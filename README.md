@@ -1,5 +1,5 @@
 
-# Invoice That Almost Got Paid: Sadhu Shankar
+# Invoice That Almost Got Paid:
 
 ## The problem, in my words
 
