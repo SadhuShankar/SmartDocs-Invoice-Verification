@@ -1,5 +1,5 @@
 
-# Invoice That Almost Got Paid: Shankar Sadhu
+# Invoice That Almost Got Paid: Sadhu Shankar
 
 ## The problem, in my words
 
@@ -158,4 +158,3 @@ I treated AI-extracted information as potentially incorrect and implemented vali
 - Add secure deployment and monitoring.
 - Improve extraction accuracy across different invoice layouts.
 
-## Demo: [Add your 3–5 minute video link]
